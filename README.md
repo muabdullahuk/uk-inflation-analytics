@@ -19,4 +19,4 @@ python study.py
 
 ## Provenance and scope
 
-AI-assisted extension of an inflation data story. Source: Office for National Statistics, [D7BT index](https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23) and [D7G7 annual rate](https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23). Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+Extension of an inflation data story. Source: Office for National Statistics, [D7BT index](https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23) and [D7G7 annual rate](https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23). Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
