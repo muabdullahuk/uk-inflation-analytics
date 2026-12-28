@@ -1,0 +1,11 @@
+{
+  "months": 132,
+  "peak_month": "2022-10",
+  "peak_rate": 11.1,
+  "end": "2025-12",
+  "end_rate": 3.4,
+  "peak_index": 126.2,
+  "end_index": 140.1,
+  "max_rounding_gap_pp": 0.115,
+  "price_change_since_peak": 11.01
+}
