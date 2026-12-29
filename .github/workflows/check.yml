@@ -1,5 +1,12 @@
 name: Offline checks
-on: workflow_dispatch
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -17,3 +24,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest -v
+      - run: python study.py | diff - results.json
